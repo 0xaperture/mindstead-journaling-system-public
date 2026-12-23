@@ -1,34 +1,21 @@
-# Optional templates
-Use only prompts that help; free-form entries are welcome.
+# Optional prompts
+
+Use only prompts that help; blank pages are fine.
 
 ## Observer
-- Date / context:
-- What happened or caught my attention?
-- What am I feeling or noticing?
-- What do I want to capture without judgment?
+Date / fleeting thought, event, task or observation.
 
-## Commander
-- What matters now?
-- Commitments and next actions:
-- Progress / obstacles:
-- What should change?
+## Commander evening review
+What matters today? What did I notice or feel? What needs action? What can I let go? Optional photograph or gratitude.
 
 ## Architect
-- Question or idea:
-- Connections and possibilities:
-- Assumptions / alternatives:
-- What might be worth exploring?
-
-## Sage knowledge note
-- Concept:
-- Explanation in my own words:
-- Source / evidence:
-- Application and limitations:
-- Related notes:
+Question or idea / possibilities / connections / counterpoints / next experiment.
 
 ## Harvest
-- What mattered?
-- What did I learn?
-- What am I grateful for?
-- What is worth retaining or acting on?
-- Optional destinations: Commander / Architect / Sage / Press.
+What stands out? What themes recur? What did I learn? What should I release, apply, develop, preserve or share?
+
+## Sage knowledge note
+Title / insight in my own words / source and context / uncertainty / useful connections or applications.
+
+## Optional adaptation review
+What helped? What introduced friction? What can I remove or change?

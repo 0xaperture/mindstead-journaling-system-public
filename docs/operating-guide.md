@@ -1,12 +1,13 @@
 # Operating guide
-## Daily practice
-Capture naturally in the Observer; use the Commander for commitments and priorities; use the Architect when curiosity calls. Choose the Workbench when a question needs sustained investigation. No daily entry is mandatory.
 
-## Harvest
-At a convenient interval (weekly is a suggested starting point), revisit selected entries and Workbench outbox items. Ask what mattered, what changed, what remains unresolved, and what is worth retaining. Route actionable commitments to Commander, ideas to Architect, durable knowledge to Sage, and appropriate writing ideas to Press. Leave the rest where it is.
+## Throughout the day
+Capture in an Observer when useful. Use the Commander directly when available; use the Architect or Workbench for deeper exploration. For venting, use a field journal; after reflection, retain only useful lessons and shred pages if appropriate. Do not destroy records that must be retained.
 
-## Press
-Develop selected insights in Field Notes Studio for possible publication. Separate personal reflection from public claims; verify facts, remove identifying information and obtain consent when appropriate. Publishing is optional.
+## Evening review
+Review available Observer notes. Bring relevant thoughts, tasks, events or reflections into the Commander. Decide what needs action, further exploration, or no further attention. Skip duplication. If a review is missed, resume when practical rather than creating a backlog obligation.
 
-## Privacy
-Keep private journals, vaults, credentials, exports and identifiable photographs outside the public repository. Review examples and image metadata before publication.
+## Weekly Harvest
+Set aside a block of time. Revisit meaningful entries across journals and Workbench. Notice themes; distinguish observations from interpretations; distill useful insights in your own words. Route actionable items to Commander, developing ideas to Architect or Workbench, durable knowledge to Sage, and optional writing ideas to Press. Leave or release the rest. No minimum number of outputs.
+
+## Periodic adaptation
+Ask whether the tools still serve the practice. Remove friction before adding infrastructure. Habit tracking is optional and should focus on habits that genuinely matter. See [evaluation](evaluating-mindstead.md).

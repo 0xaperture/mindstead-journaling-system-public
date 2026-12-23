@@ -1,11 +1,17 @@
-# Architecture
+# Ecosystem architecture
+
 ## Inner Council
-- **Observer — Awareness:** Capture fleeting thoughts, lists, experiences, raw emotions and observations. The pocket notebook extends capture away from home.
-- **Commander — Direction:** Plan, prioritize, track commitments and trajectory, review progress and decide what matters next.
-- **Architect — Possibility:** Explore questions, connect ideas, imagine alternatives and develop original concepts in a chronological intellectual journal.
-- **Sage — Wisdom:** Preserve durable knowledge, mental models, lessons, tools and principles in Obsidian. The Sage is a library, not a fourth journal.
+- **Observers:** distributed pocket notebooks, available where life happens. Capture freely; no obligation to transcribe every entry.
+- **Commander:** main physical journal for reflection, planning, decisions, gratitude and lived experiences. Physical photographs belong here when desired.
+- **Architect:** chronological creative journal for original concepts, mental models and tools. It is a perspective for exploring possibilities, not a topic-specific archive.
+- **Sage:** curated personal knowledge base (PKB) in Obsidian. It informs all perspectives; it is not a fourth physical journal.
 
 ## Supporting components
-The Workbench is a shared project-oriented environment for deeper work. The Harvest is a selective review practice, not a storage location. The Press is an optional publishing outlet. Physical photos, tickets and other artifacts may enrich paper entries.
+- **Workbench:** shared reMarkable workspace for topic/project-based research, experiments, annotation, recipes and reference. The Architect is a way of thinking; the Workbench is a place to work.
+- **Harvest:** a weekly review and synthesis practice, not a notebook or repository.
+- **Press:** optional publication outlet, currently Substack. Drafting tools may assist without becoming mandatory.
 
-The Architect is a way of thinking; the Workbench is a place to think and work. The Sage informs all components. Any journal can feed the Sage directly or through Harvest. There is no mandatory processing pipeline.
+## Information lifecycle
+Capture → reflect and explore → distill → preserve, where appropriate. Entries can instead be released, understood, acted on, or developed further. The Sage feeds future thinking; the Press may draw from any appropriate source. See [cultivation funnel](cultivation-funnel.md).
+
+The former separate venting, wisdom, photography and recipe journals are planned for retirement. Their functions are absorbed by existing components, not lost. Keep sensitive material private; transfer only what is useful.
