@@ -4,9 +4,8 @@ This is a constructed mapping of an idea onto Mindstead, not a record of the aut
 
 | Component | Possible activity |
 |---|---|
-| Observer | Notice the quiet flight of an owl |
+| Observers | Notice the quiet flight of an owl; explore the metaphor, counterarguments and when further thinking is useful |
 | Commander | Reflect on how self-doubt and repetitive deliberation can interfere with personal ambitions |
-| Architect | Explore the metaphor, counterarguments and when further thinking is useful |
 | Workbench | Investigate related concepts, such as OODA, and test the analogy |
 | Harvest | Distill the distinction between useful deliberation and repetitive thinking that no longer reduces uncertainty |
 | Sage | Preserve a qualified mental model, including limitations |

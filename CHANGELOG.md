@@ -1,5 +1,12 @@
 # Release history
 
+## v2.1 — Consolidation Without Loss of Capability
+- Retire the separate Architect journal; integrate ideation and creative exploration into the Observers.
+- Clarify the Observer–Workbench boundary and two physical journal types.
+- Use Mindstead ecosystem in place of Inner Council in current documentation.
+- Update diagrams, templates, workflows and illustrative example.
+- Preserve PARA, evening review, weekly Harvest and selective preservation.
+
 ## v2.0 — From System to Practice
 - Refocus on tools, system, practice and outcomes.
 - Clarify distributed Observers and Commander as main journal.
