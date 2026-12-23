@@ -1,16 +1,15 @@
-# Illustrative example: A walk in the park
-*Fictional example, not a personal journal entry.*
+# Illustrative example — The Owl Flight Principle
 
-Observer: A walk felt more restorative when I left my phone in my pocket. I noticed sounds and details I normally miss.
+This is a constructed mapping of an idea onto Mindstead, not a record of the author's actual journal entries or exact creative process.
 
-Architect: Could fewer distractions help me notice more in other parts of life? When might technology actually improve attention?
+| Component | Possible activity |
+|---|---|
+| Observer | Notice the quiet flight of an owl |
+| Commander | Reflect on how self-doubt and repetitive deliberation can interfere with personal ambitions |
+| Architect | Explore the metaphor, counterarguments and when further thinking is useful |
+| Workbench | Investigate related concepts, such as OODA, and test the analogy |
+| Harvest | Distill the distinction between useful deliberation and repetitive thinking that no longer reduces uncertainty |
+| Sage | Preserve a qualified mental model, including limitations |
+| Press | Optionally develop a reflective article |
 
-Workbench: Compare several walks with different phone habits. Note context and alternative explanations; avoid treating a small personal experiment as scientific proof.
-
-Harvest: The useful insight is that deliberately reducing distractions sometimes makes room for attention.
-
-Sage: Create a tentative note on attention and environmental cues, with limitations and links to relevant reading.
-
-Commander: Try one distraction-free walk next week, if it remains worthwhile.
-
-Press: Optionally develop a reflective essay, distinguishing personal experience from general evidence.
+The insight could also simply inform a decision without becoming a permanent note or article. The example illustrates possible routes, not a required sequence.

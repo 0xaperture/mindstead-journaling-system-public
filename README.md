@@ -1,52 +1,61 @@
 # Mindstead
-### A Personal Journaling & Knowledge Ecosystem
+### A personal journaling and knowledge practice
 *A place to cultivate the mind.*
 
-Created by Sonny Ayran · Living framework
+**v2.0 — From System to Practice** · Sonny Ayran · Living framework
 
-Mindstead gives thoughts a place to land, emotions room to be felt, ideas space to grow, and experiences an opportunity to become wisdom. It combines paper journaling, digital working spaces and personal knowledge management to cultivate clarity, gratitude, creativity, meaning and intentional living.
+Mindstead gives thoughts a place to land, emotions room to be expressed, ideas space to grow, and experiences an opportunity to become wisdom. It is an evolving practice supported by analog and digital tools, not a system to maintain for its own sake.
 
-## Architecture
+## The practice
+Capture thoughts, emotions and experiences; reflect and explore; distill what matters; preserve what is worth keeping. Release, understanding, action and creative expression are equally legitimate outcomes. No entry must travel through every stage.
+
 ```mermaid
 flowchart TD
- L[Life: thoughts, emotions, experiences, learning] --> O[Observer]
- L --> C[Commander]
- L --> A[Architect]
- O <--> W[Workbench]
- C <--> W
+ L[Life: thoughts, emotions, experiences, learning] --> O[Observers: capture]
+ O --> C[Commander: review and reflect]
+ C <--> A[Architect: develop concepts]
+ C <--> W[Workbench: research and experiment]
  A <--> W
- O --> H[Harvest]
- C --> H
+ C --> H[Harvest: selective review]
  A --> H
  W --> H
- H --> S[Sage: knowledge library]
- S --> O
+ H --> S[Sage: personal knowledge base]
+ H --> P[Press: optional sharing]
+ H --> C
  S --> C
  S --> A
  S --> W
- H --> P[Press: optional sharing]
+ O -.-> R[Release or understand]
+ C -.-> R
+ C --> T[Intentional action]
+ A -.-> P
 ```
-The arrows show possible routes, not mandatory steps. The Observer, Commander, Architect and Sage form the Inner Council.
+Arrows represent possible routes, not mandatory transfers. The Inner Council comprises the Observers, Commander, Architect and Sage.
 
-| Component | Purpose | Environment |
+| Component | Function | Medium |
 |---|---|---|
-| Observer | Awareness and expression | Paper journal and pocket notebook |
-| Commander | Direction and intentional living | Paper journal |
-| Architect | Possibility and creation | Paper journal |
-| Sage | Enduring wisdom | Obsidian |
-| Workbench | Investigation and development | reMarkable 2 |
-| Harvest | Selective reflection and distillation | Periodic practice |
-| Press | Expression and sharing | Field Notes Studio |
+| Observers | Distributed capture | Pocket notebooks |
+| Commander | Daily reflection and direction | Main physical journal, including photographs |
+| Architect | Original concepts and creative exploration | Physical journal |
+| Workbench | Research, experimentation and references | reMarkable, PARA |
+| Harvest | Review and distillation | Weekly practice |
+| Sage | Enduring knowledge | Obsidian personal knowledge base |
+| Press | Optional sharing | Substack; Field Notes Studio may support drafting |
 
 ## Explore
 - [Philosophy](docs/philosophy.md)
 - [Architecture](docs/architecture.md)
+- [Cultivation funnel](docs/cultivation-funnel.md)
 - [Operating guide](docs/operating-guide.md)
 - [Workbench](docs/workbench.md)
-- [Knowledge library](docs/sage.md)
+- [Sage](docs/sage.md)
 - [Notation](docs/notation.md)
-- [Practical workflows](workflows/practical-workflows.md)
-- [Reusable templates](templates/journal-templates.md)
+- [Design decisions](docs/design-decisions.md)
+- [Evaluating Mindstead](docs/evaluating-mindstead.md)
+- [Evolution](docs/evolution.md)
+- [Workflows](workflows/practical-workflows.md)
+- [Templates](templates/journal-templates.md)
 - [Illustrative example](examples/example.md)
+- [Release history](CHANGELOG.md)
 
-Mindstead is a living personal framework, not a rigid productivity system or a substitute for professional mental health care. No personal journal entries are included.
+The evening review and weekly Harvest are intended practices, still being refined. Mindstead is not a universal prescription or a substitute for professional mental health care. No private journal entries or knowledge vault are included. See [copyright notice](COPYRIGHT.md).
