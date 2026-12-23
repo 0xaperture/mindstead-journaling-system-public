@@ -4,7 +4,9 @@ Mindstead began with one hardback Moleskine, Bullet Journal rapid logging and ha
 
 In early 2026, separate wisdom, venting, photography and recipe journals each solved a local problem, but together became difficult to maintain. Physical photographs in the Commander remained a valued addition.
 
-The planned 2027 direction retires those separate subject journals, retains Observers and Commander, introduces the Architect, uses the reMarkable Workbench with PARA, and develops an evening review and weekly Harvest into the Sage. The Press remains optional.
+The planned 2027 direction retires those separate subject journals, retains Observers and Commander, uses the reMarkable Workbench with PARA, and develops an evening review and weekly Harvest into the Sage. The Press remains optional.
+
+Version 2.0 proposed a separate Architect journal. Version 2.1 retires that journal and absorbs its creative purpose into the Observers, with the Workbench available for deeper development. The current architecture uses the term Mindstead ecosystem rather than Inner Council.
 
 The lesson: having a place for everything does not establish a practice for working with it. Fewer independent practices matter more than simply counting components. This is a living design; the new rhythm has yet to be validated over time.
 

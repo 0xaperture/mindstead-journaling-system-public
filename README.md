@@ -2,7 +2,7 @@
 ### A personal journaling and knowledge practice
 *A place to cultivate the mind.*
 
-**v2.0 — From System to Practice** · Sonny Ayran · Living framework
+**v2.1 — Consolidation Without Loss of Capability** · Sonny Ayran · Living framework
 
 Mindstead gives thoughts a place to land, emotions room to be expressed, ideas space to grow, and experiences an opportunity to become wisdom. It is an evolving practice supported by analog and digital tools, not a system to maintain for its own sake.
 
@@ -11,32 +11,30 @@ Capture thoughts, emotions and experiences; reflect and explore; distill what ma
 
 ```mermaid
 flowchart TD
- L[Life: thoughts, emotions, experiences, learning] --> O[Observers: capture]
+ L[Life: thoughts, emotions, experiences, learning] --> O[Observers: capture and explore]
  O --> C[Commander: review and reflect]
- C <--> A[Architect: develop concepts]
  C <--> W[Workbench: research and experiment]
- A <--> W
+ O <--> W
  C --> H[Harvest: selective review]
- A --> H
+ O --> H
  W --> H
  H --> S[Sage: personal knowledge base]
  H --> P[Press: optional sharing]
  H --> C
  S --> C
- S --> A
+ S --> O
  S --> W
  O -.-> R[Release or understand]
  C -.-> R
  C --> T[Intentional action]
- A -.-> P
+ O -.-> P
 ```
-Arrows represent possible routes, not mandatory transfers. The Inner Council comprises the Observers, Commander, Architect and Sage.
+Arrows represent possible routes, not mandatory transfers. Mindstead uses two types of physical journals: Observers and Commander. Creative exploration is integrated into the Observers; deeper development can move to the Workbench.
 
 | Component | Function | Medium |
 |---|---|---|
-| Observers | Distributed capture | Pocket notebooks |
+| Observers | Distributed capture and creative exploration | Pocket notebooks |
 | Commander | Daily reflection and direction | Main physical journal, including photographs |
-| Architect | Original concepts and creative exploration | Physical journal |
 | Workbench | Research, experimentation and references | reMarkable, PARA |
 | Harvest | Review and distillation | Weekly practice |
 | Sage | Enduring knowledge | Obsidian personal knowledge base |

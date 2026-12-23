@@ -4,14 +4,14 @@ The funnel represents selective attention, not a compulsory pipeline. The garden
 
 ```mermaid
 flowchart TD
- I[Thoughts, emotions, experiences, learning] --> C[Capture generously]
- C --> E[Reflect and explore]
- E --> D[Distill and decide]
+ I[Thoughts, emotions, experiences, learning] --> C[Capture and explore: Observers]
+ C --> E[Reflect and develop: Commander and Workbench]
+ E --> D[Distill and decide: Harvest]
  E --> R[Release or understand]
  D --> R
  D --> A[Apply: Commander]
  D --> K[Preserve: Sage]
- D --> X[Develop: Architect or Workbench]
+ D --> X[Develop: Observers or Workbench]
  D --> P[Share: Press, optional]
  X --> E
  K --> E
